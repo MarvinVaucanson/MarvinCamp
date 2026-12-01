@@ -27,7 +27,7 @@
     </div>
     <div class="flex-2">
         <Extlink></Extlink>
+                <!-- <Deezer></Deezer> -->
     </div>
-    <!-- <Deezer></Deezer> -->
     <Footbar></Footbar>
 </div>

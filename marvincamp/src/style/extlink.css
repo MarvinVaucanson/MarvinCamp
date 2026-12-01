@@ -1,0 +1,83 @@
+.desktop-menu {
+	display: grid;
+	grid-auto-flow: column;
+	grid-template-rows: repeat(4, 140px);
+	grid-auto-columns: 180px;
+	gap: 24px;
+	width: max-content;
+	max-width: 100%;
+	padding: 24px;
+}
+
+.desktop-icon {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 10px;
+	padding: 12px;
+	border: 1px solid transparent;
+	border-radius: 6px;
+	background: transparent;
+	color: white;
+	font: inherit;
+	text-align: center;
+	text-decoration: none;
+	text-shadow: 0 1px 3px rgb(0 0 0 / 90%);
+	transition: background-color 120ms ease, border-color 120ms ease;
+	cursor: pointer;
+}
+
+.desktop-icon:hover,
+.desktop-icon:focus-visible {
+	border-color: rgb(255 255 255 / 55%);
+	background: rgb(255 255 255 / 20%);
+	outline: none;
+}
+
+.icon-frame {
+	display: grid;
+	width: 56px;
+	height: 56px;
+	place-items: center;
+	overflow: hidden;
+	border: 1px solid rgb(255 255 255 / 70%);
+	border-radius: 10px;
+	background: rgb(255 255 255 / 90%);
+	box-shadow: 0 2px 6px rgb(0 0 0 / 35%);
+}
+
+.icon-frame img {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+}
+
+.stairs-icon {
+	width: 38px;
+	height: 38px;
+	color: #183044;
+}
+
+.icon-fallback {
+	color: #183044;
+	font-family: Arial, sans-serif;
+	font-size: 15px;
+	font-weight: 700;
+	text-shadow: none;
+}
+
+.icon-label {
+	white-space: nowrap;
+	font-size: 17px;
+	line-height: 1.05;
+}
+
+@media (max-width: 640px) {
+	.desktop-menu {
+		grid-auto-flow: row;
+		grid-template: none / repeat(auto-fit, minmax(150px, 1fr));
+		grid-auto-rows: 140px;
+		width: 100%;
+		box-sizing: border-box;
+	}
+}

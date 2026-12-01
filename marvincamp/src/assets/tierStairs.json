@@ -1,0 +1,38 @@
+[
+	{
+		"address": "Montée Coquillat",
+		"latitude": 45.7737,
+		"longitude": 4.8375,
+		"ratings": {
+			"difficulté": 5,
+			"vue": 10,
+			"praticité": 9,
+			"éclairage": 10,
+			"tag": 9
+		}
+	},
+	{
+		"address": "Esclier Croix paquet",
+		"latitude": 45.77215,
+		"longitude": 4.8367,
+		"ratings": {
+			"difficulté": 10,
+			"vue": 10,
+			"praticité": 9,
+			"éclairage": 10,
+			"tag": 10
+		}
+	},
+	{
+		"address": "Montée de la Grande Côte",
+		"latitude": 45.7715,
+		"longitude": 4.83165,
+		"ratings": {
+			"difficulté": 9,
+			"vue": 9,
+			"praticité": 9,
+			"éclairage": 7,
+			"tag": 10
+		}
+	}
+]
